@@ -2,10 +2,10 @@
   "menu_title": "SYSTEM SELECT",
   "systems": [
     {
-      "name": "ARESS V1",
+      "name": "ELLYCRACKED",
       "status": "ONLINE",
-      "lib_name": "lib",
-      "download_url": "here",
+      "lib_name": "libELLY2.so",
+      "download_url": "https://raw.githubusercontent.com/paoloadizas11-sudo/lib/main/libELLY2.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
